@@ -1,7 +1,7 @@
 # GrowthSourced — website (Chrome-extensie, binnenkort)
 
 Kopie van www.growthsourced.com (29 november 2026), omgezet van de dienst voor €249,99 per maand naar een Google Chrome-extensie
-die klanten zelf gebruiken: **€24,99 per maand inclusief btw, de eerste 7 dagen gratis**.
+die klanten zelf gebruiken: **7 dagen gratis zonder betaalgegevens, daarna Pro voor €24,99 per maand inclusief btw**.
 
 De extensie is nog niet klaar. De site meldt hem daarom als "binnenkort beschikbaar" en verzamelt interesse via WhatsApp en e-mail.
 Er zit geen betaalsysteem in de website.
@@ -10,7 +10,7 @@ Er zit geen betaalsysteem in de website.
 
 - **Bovenaan:** een aankondigingsbalk "Nieuw: GrowthSourced komt als Google Chrome-extensie" en in de hero het label
   "Google Chrome-extensie · binnenkort beschikbaar". De paginatitel begint met "Chrome-extensie".
-- **Prijs:** €24,99 per maand incl. btw, 7 dagen gratis, maandelijks opzegbaar. De rekentool rekent met €24,99 en zonder opstartkosten.
+- **Prijs:** 7 dagen gratis zonder betaalgegevens; wie verder wil, stapt over op Pro voor €24,99 per maand incl. btw, maandelijks opzegbaar. De rekentool rekent met €24,99 en zonder opstartkosten.
 - **Vervallen:** €249,99 per maand, €75 opstartkosten, de volgersgarantie (minimaal 200 per maand), het kennismakingsgesprek,
   de afsprakenplanner (Google Agenda-koppeling) en het inloggen via de VPS.
 - **Knoppen** "Vrijblijvend kennismaken" zijn nu "Houd me op de hoogte"; ze gaan naar de kaart "Binnenkort beschikbaar" (`#start`),
