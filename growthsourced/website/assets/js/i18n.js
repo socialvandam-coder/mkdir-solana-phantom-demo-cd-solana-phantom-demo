@@ -222,12 +222,10 @@ window.SL = (function(){
     f11: ["Hoe zit het met mijn inloggegevens?", "What about my login details?"],
     f12: ["Die deel je met niemand, ook niet met ons. De extensie werkt in je eigen Chrome-browser, terwijl je zelf bent ingelogd op Instagram.", "You share them with no one, not even us. The extension works in your own Chrome browser while you are logged in to Instagram yourself."],
     f13: ["Wat gebeurt er als ik stop?", "What happens if I stop?"],
-    f14: ["Dan zeg je Pro op; het stopt aan het eind van de lopende maand. De volgers die je in die tijd hebt opgebouwd, blijven gewoon van jou.", "Then you cancel Pro; it ends at the end of the current month. The followers you built up in that time stay yours."],
+    f14: ["Pro loopt per maand en verlengt automatisch. Je kunt elke maand opzeggen; Pro stopt dan aan het eind van de lopende maand. De volgers die je in die tijd hebt opgebouwd, blijven gewoon van jou.", "Pro runs per month and renews automatically. You can cancel any month; Pro then ends at the end of the current month. The followers you built up in that time stay yours."],
     f15: ["Over het abonnement", "About the subscription"],
     f16: ["Wat kost het?", "What does it cost?"],
     f17: ["De eerste 7 dagen zijn gratis en daarvoor vul je geen betaalgegevens in. Wil je daarna verder, dan stap je over op Pro: €24,99 per maand, inclusief btw, zonder opstartkosten. Ter vergelijking: voor hetzelfde concept betalen bedrijven bij een bureau normaal €200 tot €500 per maand, exclusief btw. Dat is zo'n tien keer zoveel.", "The first 7 days are free and you don't enter any payment details. If you want to continue afterwards, you upgrade to Pro: €24.99 per month, including VAT, with no setup fee. For comparison: for the same concept, businesses normally pay an agency €200 to €500 a month, excluding VAT. That's about ten times as much."],
-    f18: ["Hoe lang loopt een abonnement?", "How long does a subscription run?"],
-    f19: ["Je Pro-abonnement loopt per maand en verlengt automatisch. Je kunt elke maand opzeggen.", "Your Pro subscription runs per month and renews automatically. You can cancel any month."],
     f_nda_q: ["Hoe werkt de gratis proefweek?", "How does the free trial week work?"],
     f_nda_a: ["Je installeert de extensie en gebruikt 7 dagen gratis alle functies. Je vult geen betaalgegevens in, dus er wordt ook niets afgeschreven. Na 7 dagen kies je zelf of je overstapt op Pro voor €24,99 per maand inclusief btw.", "You install the extension and use every feature free for 7 days. You don't enter payment details, so nothing is ever charged. After 7 days you decide whether to upgrade to Pro for €24.99 per month including VAT."],
 

@@ -1508,3 +1508,10 @@ footer{ padding:72px 0 28px; }
 
 /* link in een FAQ-antwoord (TradingVPS) */
 .faq-a .faq-link{ color:var(--mint-dark); font-weight:700; text-underline-offset:3px; }
+
+/* FAQ naast elkaar: de vier groepen staan in één raster van twee rijen, zodat "Over je doelgroep" en
+   "Over het abonnement" altijd op dezelfde hoogte beginnen, ook als een vraag over twee regels loopt */
+@media (min-width:1000px){
+  .faq-groups{ grid-template-rows:auto auto; grid-auto-flow:column; row-gap:30px; }
+  .faq-col{ display:contents; }
+}
