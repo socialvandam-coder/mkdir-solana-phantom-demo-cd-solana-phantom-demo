@@ -234,6 +234,10 @@ window.SL = (function(){
     // ── Extensie: nieuwe FAQ, proefweek-formulier, footer ──
     f_dev_q: ["Werkt het ook op mijn telefoon?", "Does it work on my phone?"],
     f_dev_a: ["De extensie werkt in Google Chrome op je computer. Op je telefoon gebruik je Instagram gewoon zoals altijd.", "The extension works in Google Chrome on your computer. On your phone you use Instagram as always."],
+    f_vps_q: ["Kan de extensie dag en nacht blijven draaien?", "Can the extension keep running day and night?"],
+    f_vps_a: ["De extensie werkt zolang Chrome open staat. Wil je dat hij ook doorloopt als je eigen computer uit staat, dan kun je Chrome met de extensie op een Windows-VPS zetten: een computer in de cloud die dag en nacht aan staat. Een VPS met Windows kun je bijvoorbeeld huren bij TradingVPS.", "The extension works as long as Chrome is open. If you want it to keep running while your own computer is off, you can run Chrome with the extension on a Windows VPS: a computer in the cloud that stays on day and night. You can rent a Windows VPS from TradingVPS, for example."],
+    f_vps_l: ["Bekijk TradingVPS", "View TradingVPS"],
+    f_vps_n: ["(doorverwijslink)", "(referral link)"],
     f_when_q: ["Wanneer is de extensie beschikbaar?", "When will the extension be available?"],
     f_when_a: ["Binnenkort: we leggen de laatste hand aan de extensie. Laat het ons weten via WhatsApp of mail, dan hoor je het als eerste zodra hij in de Chrome Web Store staat.", "Soon: we're putting the finishing touches on the extension. Let us know on WhatsApp or by email and you'll be the first to hear when it's in the Chrome Web Store."],
     st_title: ["Binnenkort beschikbaar", "Coming soon"],

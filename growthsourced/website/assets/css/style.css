@@ -1505,3 +1505,6 @@ footer{ padding:72px 0 28px; }
 .price-card .pf-compare{ display:flex; align-items:flex-start; gap:10px; margin:20px 0 0; padding:12px 14px; border-radius:14px;
   background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); color:rgba(255,255,255,.88); font-size:.92rem; line-height:1.5; max-width:44ch; }
 .price-card .pf-compare svg{ width:18px; height:18px; flex:none; margin-top:2px; color:#C9C3FF; }
+
+/* link in een FAQ-antwoord (TradingVPS) */
+.faq-a .faq-link{ color:var(--mint-dark); font-weight:700; text-underline-offset:3px; }
