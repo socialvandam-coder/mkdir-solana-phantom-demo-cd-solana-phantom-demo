@@ -20,11 +20,21 @@ Er zit geen betaalsysteem in de website.
 - **Juridisch:** voorwaarden, privacy- en cookieverklaring zijn aangepast (abonnement, proefweek, herroepingsrecht, geen VPS of planner meer).
 - Alles staat in het Nederlands én Engels (`assets/js/i18n.js`).
 
+## Landingspagina (funnel)
+
+`website/extensie.html` (www.growthsourced.com/extensie.html) is een losse pagina met één doel: mensen op de lijst zetten
+voor de extensie, via WhatsApp of mail. Geen menu, alleen het GrowthSourced-logo (gaat naar de hoofdsite) en steeds dezelfde knop.
+Opbouw: prijsvergelijking met een bureau, herkenbare problemen, zo werkt het, wat je krijgt + prijs, voor wie, zonder risico,
+vragen en een afsluitende oproep. Op telefoons staat de knop vast onderin. De pagina is alleen in het Nederlands.
+Het WhatsApp-bericht van deze pagina ("Zet me op de lijst voor de Chrome-extensie") wijkt af van de hoofdsite, zodat je ziet
+welke aanmeldingen via de funnel binnenkomen. Gebruik deze link voor advertenties en in je Instagram-bio.
+
 ## Bestanden
 
 ```
 website/
   index.html               de pagina (Nederlandse tekst staat direct in de HTML)
+  extensie.html            de landingspagina (funnel), alleen Nederlands, eigen stijlen bovenin het bestand
   assets/js/i18n.js        alle teksten in NL en EN — pas een tekst altijd hier én in index.html aan
   assets/js/main.js        menu, thema, rekentool, voorbeeldgrafiek, FAQ
   assets/css/style.css     opmaak (nieuw onderaan: aankondigingsbalk, extensie-label, kaart "Binnenkort beschikbaar")
