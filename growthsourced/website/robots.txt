@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /assets/clients/
+
+Sitemap: https://www.growthsourced.com/sitemap.xml

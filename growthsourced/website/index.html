@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>GrowthSourced | Chrome-extensie: laat je Instagram groeien met de juiste volgers</title>
+<meta content="De GrowthSourced Chrome-extensie laat je Instagram organisch groeien met echte mensen uit je doelgroep. 7 dagen gratis, daarna €24,99 per maand incl. btw." name="description"/>
+<link href="https://www.growthsourced.com/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="GrowthSourced" property="og:site_name"/>
+<meta content="https://www.growthsourced.com/" property="og:url"/>
+<meta content="GrowthSourced | Chrome-extensie: laat je Instagram groeien met de juiste volgers" property="og:title"/>
+<meta content="De GrowthSourced Chrome-extensie laat je Instagram organisch groeien met echte mensen uit je doelgroep. 7 dagen gratis, daarna €24,99 per maand incl. btw." property="og:description"/>
+<meta content="https://www.growthsourced.com/assets/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="nl_NL" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "GrowthSourced", "url": "https://www.growthsourced.com/", "logo": "https://www.growthsourced.com/assets/logo/growthsourced-logo-icon.png", "email": "info@growthsourced.com", "sameAs": ["https://www.instagram.com/growthsourced"]}</script>
+<link href="assets/logo/growthsourced-logo-icon-transparant.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/logo/growthsourced-logo-icon.png" rel="icon" sizes="1024x1024" type="image/png"/>
+<link href="assets/logo/growthsourced-logo-icon.jpg" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<meta content="noimageindex" name="robots"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script>
+/* Intro (preloader): plays on the first visit in a browser session, never with "reduce motion".
+   ?intro in the address shows it again (for testing). Without JavaScript there is no intro. */
+(function(){ try {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia && matchMedia('(max-width:600px)').matches) document.documentElement.classList.add('hero-anim');   /* phone: the hero text slides in (animations.js, heroIn) */
+  if (!/[?&]intro\b/.test(location.search) && sessionStorage.getItem('sl-intro-seen')) return;
+  sessionStorage.setItem('sl-intro-seen', '1');
+  document.documentElement.classList.add('sl-intro');
+} catch (e) {} })();
+</script>
+<script src="assets/js/i18n.js"></script>
+</head>
+<body>
+<div aria-hidden="true" class="intro">
+<div class="intro-logo">
+<span class="intro-tile"><svg class="intro-mark" fill="none" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path class="intro-link" d="M9.6 10.6l4.8-3.2" pathLength="1"></path><path class="intro-link" d="M9.6 13.4l4.8 3.2" pathLength="1"></path><circle class="intro-node" cx="7" cy="12" r="3"></circle><circle class="intro-node" cx="17" cy="6" r="3"></circle><circle class="intro-node" cx="17" cy="18" r="3"></circle></svg></span>
+<span class="intro-word">GrowthSourced</span>
+</div>
+</div>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="announce"><div class="wrap announce-in"><span class="announce-new"><span data-i18n="ann_new">Nieuw</span></span><span class="announce-txt"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 8.5h8.2M9 13.8l-4.2 4.8M15 13.8l1.8 7"></path></svg><span data-i18n="ann_txt">GrowthSourced komt als Google Chrome-extensie: 7 dagen gratis, daarna €24,99 per maand.</span></span><a class="announce-link" href="#start"><span data-i18n="ann_link">Houd me op de hoogte</span><span aria-hidden="true"> →</span></a></div></div>
+<header>
+<div class="wrap nav">
+<a class="wordmark" href="#top"><span class="mark"><svg fill="none" stroke="#fff" stroke-width="2" viewbox="0 0 24 24"><circle cx="7" cy="12" r="3"></circle><circle cx="17" cy="6" r="3"></circle><circle cx="17" cy="18" r="3"></circle><path d="M9.6 10.6l4.8-3.2M9.6 13.4l4.8 3.2"></path></svg></span>GrowthSourced</a>
+<ul class="navlinks">
+<li><a href="#werkwijze"><span data-i18n="t0">Werkwijze</span></a></li>
+<li><a href="#resultaten"><span data-i18n="t1">Resultaten</span></a></li>
+<li><a href="#tarieven"><span data-i18n="t2">Prijs</span></a></li>
+<li><a href="#faq"><span data-i18n="t3">Veelgestelde vragen</span></a></li>
+</ul>
+<div style="display:flex; align-items:center;">
+<button aria-label="Open menu" class="hamburger" id="menuOpen" type="button">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+</button>
+<a class="btn btn-primary nav-cta" href="#start"><span data-i18n="t4">Houd me op de hoogte</span></a>
+<button aria-label="Switch language" class="lang-toggle" id="langToggle" type="button">EN</button>
+<button aria-label="Wissel tussen licht en donker" class="theme-toggle" data-i18n-attr="a0" id="themeToggle" type="button">
+<svg fill="none" id="themeIcon" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"></svg>
+</button>
+</div>
+</div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+<button aria-label="Sluit menu" class="menu-close" data-i18n-attr="a1" id="menuClose" type="button">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+<ul>
+<li><a href="#werkwijze"><span data-i18n="t5">Werkwijze</span></a></li>
+<li><a href="#resultaten"><span data-i18n="t6">Resultaten</span></a></li>
+<li><a href="#tarieven"><span data-i18n="t7">Prijs</span></a></li>
+<li><a href="#faq"><span data-i18n="t8">Veelgestelde vragen</span></a></li>
+</ul>
+<a class="btn btn-primary" href="#start"><span data-i18n="t9">Houd me op de hoogte</span></a>
+</div>
+<main id="top">
+<section class="hero">
+<div aria-hidden="true" class="hero-bg"></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<div class="badge"><span class="stars">★★★★★</span> <span data-i18n="t10">4,8 — 200+ tevreden opdrachtgevers</span></div>
+<div class="hero-main">
+<p class="ext-pill"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 8.5h8.2M9 13.8l-4.2 4.8M15 13.8l1.8 7"></path></svg><span data-i18n="hx_pill">Google Chrome-extensie · binnenkort beschikbaar</span></p>
+<h1><span data-i18n="t11">Van nieuwe volger tot nieuwe klant</span></h1>
+<p class="lede"><strong class="lede-lead"><span data-i18n="t12a">Je Instagram groeit organisch.</span></strong> <span data-i18n="t12">Met de GrowthSourced-extensie voor Google Chrome laat je je Instagram zelf groeien. Echte mensen uit je doelgroep kiezen ervoor om je te volgen, en ze passen bij jouw merk.</span></p>
+<div class="hero-cta">
+<a class="btn btn-primary btn-lg" href="#start"><span data-i18n="t13">Houd me op de hoogte</span></a>
+<a class="btn btn-outline btn-lg" data-i18n-attr="a2" href="https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie."><span data-i18n="t14">Liever appen? Kan ook</span></a>
+</div>
+</div>
+<p class="hero-note"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg><span><strong class="hero-guarantee" data-i18n="t15g">7 dagen gratis, daarna €24,99 per maand incl. btw.</strong> <span data-i18n="t15">Uitsluitend echte profielen, geen nepvolgers en geen advertenties. Maandelijks opzegbaar.</span></span></p>
+</div>
+<div class="hero-visual">
+<div aria-hidden="true" class="phone">
+<div class="phone-bar"><span>9:41</span><span class="pb-island"></span><svg class="pb-icons" viewBox="0 0 66 12" fill="currentColor"><rect x="0" y="7.5" width="3" height="4" rx=".9"/><rect x="4.5" y="5.5" width="3" height="6" rx=".9"/><rect x="9" y="3" width="3" height="8.5" rx=".9"/><rect x="13.5" y=".5" width="3" height="11" rx=".9"/><path d="M20.6 4.6A9 9 0 0 1 33.4 4.6M23.5 7.5A5 5 0 0 1 30.5 7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="27" cy="10.3" r="1.5"/><rect x="40.5" y="1" width="21" height="10" rx="3" fill="none" stroke="currentColor" stroke-opacity=".45"/><rect x="42.5" y="3" width="14" height="6" rx="1.5"/><path d="M63 4.3v3.4c.8-.3 1.4-1 1.4-1.7s-.6-1.4-1.4-1.7z" fill-opacity=".45"/></svg></div>
+<div class="live-card">
+<div class="lc-head">
+<div class="lc-avatar">JP</div>
+<div class="lc-meta"><strong><span data-i18n="t16">Jouw profiel</span></strong><span><span data-i18n="t17">Zakelijk account · Nederland</span></span></div>
+<span class="lc-live"><i></i>Live</span>
+</div>
+<div class="lc-count"><span class="num" id="lcCount">1.248</span><small><span data-i18n="t18">volgers</span></small><span class="bump" id="lcBump"><span data-i18n="t19">+0 deze maand</span></span></div>
+<svg class="lc-spark" preserveaspectratio="none" viewbox="0 0 300 64">
+<path class="area" d="M0,56 C40,52 60,48 90,44 C120,40 140,42 170,32 C200,22 230,20 260,12 L300,6 L300,64 L0,64 Z"></path>
+<path class="line" d="M0,56 C40,52 60,48 90,44 C120,40 140,42 170,32 C200,22 230,20 260,12 L300,6"></path>
+</svg>
+<p class="lc-list"><span data-i18n="lc_list">Nieuwe volgers</span></p>
+<div class="lc-toasts" id="lcToasts"></div>
+</div>
+</div>
+<div aria-hidden="true" class="hv-card hv-card--aud">
+<span class="hv-label"><span data-i18n="hv_aud">Jouw doelgroep</span></span>
+<span class="hv-chips"><span data-i18n="hv_aud1">Fitness</span><span data-i18n="hv_aud2">Food</span><span data-i18n="hv_aud3">Utrecht</span></span>
+</div>
+<div aria-hidden="true" class="hv-card hv-card--real">
+<span class="hv-check"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span class="hv-real-txt"><strong><span data-i18n="hv_org">Organische groei</span></strong><span data-i18n="hv_real">Echte mensen, geen bots</span></span>
+</div>
+</div>
+</div>
+</section>
+<div class="clients">
+<div class="wrap"><p class="clients-label"><span data-i18n="cl_label">Deze bedrijven groeien al met GrowthSourced</span></p></div>
+<div aria-label="Profielfoto's van klanten van GrowthSourced" class="clients-marquee" data-i18n-attr="a6" role="img">
+<ul class="clients-track" style="--cols:5;--rows:4">
+<li style="--x:1;--y:2"></li>
+<li style="--x:1;--y:1"></li>
+<li style="--x:4;--y:3"></li>
+<li style="--x:3;--y:3"></li>
+<li style="--x:4;--y:0"></li>
+<li style="--x:0;--y:0"></li>
+<li style="--x:4;--y:1"></li>
+<li style="--x:3;--y:2"></li>
+<li style="--x:2;--y:1"></li>
+<li style="--x:4;--y:2"></li>
+<li style="--x:1;--y:0"></li>
+<li style="--x:2;--y:0"></li>
+<li style="--x:0;--y:1"></li>
+<li style="--x:3;--y:1"></li>
+<li style="--x:2;--y:3"></li>
+<li style="--x:1;--y:3"></li>
+<li style="--x:3;--y:0"></li>
+<li style="--x:0;--y:3"></li>
+<li style="--x:2;--y:2"></li>
+</ul>
+</div>
+</div>
+<section>
+<div class="wrap">
+<div class="split">
+<div class="section-head">
+<h2><span data-i18n="t21">Dit zien we vaak voorbijkomen</span></h2>
+<p class="lede center"><span data-i18n="t22">Bijna elke ondernemer of maker die wij spreken herkent minstens één van deze punten.</span></p>
+</div>
+<div class="problem-list">
+<div class="problem-row">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+<div><h3><span data-i18n="t22a">Je bedrijf is sterker dan je volgersaantal doet vermoeden.</span></h3><p><span data-i18n="t22b">Toch is dat getal vaak het eerste wat nieuwe klanten zien, en daar baseren ze hun oordeel op.</span></p></div>
+</div>
+<div class="problem-row">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg></div>
+<div><h3><span data-i18n="t23">Je post regelmatig, maar het volgersaantal beweegt nauwelijks.</span></h3><p><span data-i18n="t24">Sterke content verdient een groter publiek — zonder de juiste doelgroep blijft dat bereik uit.</span></p></div>
+</div>
+<div class="problem-row">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 2v20M2 12h20"></path></svg></div>
+<div><h3><span data-i18n="t25">Volgers kopen is zinloos én riskant.</span></h3><p><span data-i18n="t26">Nepaccounts leveren nooit klanten op, en Instagram grijpt in zodra groei er verdacht uitziet.</span></p></div>
+</div>
+<div class="problem-row">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 9v4M12 17h.01"></path><path d="M10.3 3.9L2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg></div>
+<div><h3><span data-i18n="t27">De meeste automatiseringstools zijn een gok met je account.</span></h3><p><span data-i18n="t28">Scraping en bot-achtige tools schenden de voorwaarden van Instagram, met accountbeperkingen als mogelijk gevolg.</span></p></div>
+</div>
+<div class="problem-row">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M8 12h8M12 8v8"></path><circle cx="12" cy="12" r="9"></circle></svg></div>
+<div><h3><span data-i18n="t29">Elke dag actief zijn op Instagram kost meer tijd dan de meeste mensen hebben.</span></h3><p><span data-i18n="t30">Blijvende zichtbaarheid vraagt een discipline die in de praktijk maar weinigen volhouden.</span></p></div>
+</div>
+</div>
+</div>
+<div class="vn">
+<div class="vn-head">
+<h3><span data-i18n="vn_h">Het verschil tussen kopen en organisch groeien</span></h3>
+<p><span data-i18n="vn_p">Gekochte volgers zijn nepaccounts die nooit iets met je account doen. Via GrowthSourced groei je organisch, met echte mensen die bij je bedrijf passen.</span></p>
+</div>
+<div aria-hidden="true" class="vn-stage" id="vnStage">
+<div class="vn-bar">
+<span class="vn-count vn-count--fake"><b id="vnFakeN">8</b><span data-i18n="vn_fake_count">Nepaccounts</span></span>
+<span class="vn-count vn-count--real"><b id="vnRealN">0</b><span data-i18n="vn_real_count">Echte volgers</span></span>
+</div>
+<span class="vn-done"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg><span data-i18n="vn_done">Alleen echte mensen uit je niche</span></span>
+</div>
+</div>
+</div>
+</section>
+<section class="section-tint">
+<div class="wrap">
+<div class="section-head">
+<h2><span data-i18n="t31">Bereken wat adverteren voor volgers zou kosten</span></h2>
+<p class="lede center"><span data-i18n="t32">Gebaseerd op wat advertenties kosten voor volgers die echt geïnteresseerd zijn.</span></p>
+</div>
+<div class="target-grid">
+<div aria-hidden="true" class="radar-wrap">
+<h3><span data-i18n="t33">Zo ziet onze targeting eruit</span></h3>
+<svg id="radar" viewbox="0 0 240 240">
+<circle class="ring" cx="120" cy="120" r="110"></circle>
+<circle class="ring" cx="120" cy="120" r="75"></circle>
+<circle class="ring" cx="120" cy="120" r="40"></circle>
+<line class="ring" x1="10" x2="230" y1="120" y2="120"></line>
+<line class="ring" x1="120" x2="120" y1="10" y2="230"></line>
+<defs><lineargradient id="sweepGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" style="stop-color:var(--mint);stop-opacity:0"></stop><stop offset="1" style="stop-color:var(--mint);stop-opacity:.35"></stop></lineargradient></defs>
+<g class="sweep"><path d="M120,120 L230,120 A110,110 0 0,0 215,65 Z" fill="url(#sweepGrad)"></path></g>
+<g id="radarDots"></g>
+<circle cx="120" cy="120" fill="var(--mint)" id="radarCore" r="6"></circle>
+</svg>
+<div class="radar-legend"><span><i class="li"></i><span data-i18n="t34">Past bij je doelgroep</span></span><span><i class="lo"></i><span data-i18n="t35">Gefilterd</span></span></div>
+</div>
+<div class="callout">
+<p><strong><span data-i18n="t36">Het verschil zit in de targeting:</span></strong> <span data-i18n="t37">de extensie selecteert de profielen die passen bij jouw merk — op interesses, locatie en vergelijkbare accounts — zodat je groeit met mensen die ook echt klant kunnen worden.</span></p>
+<div class="filter-tags"><span><span data-i18n="t38">Interesses: lifestyle, sport, food</span></span><span><span data-i18n="t39">Vergelijkbaar met: merken in jouw branche</span></span><span><span data-i18n="t40">Locatie: Nederland</span></span></div>
+</div>
+</div>
+<div class="calc-panel">
+<div class="calc-grid">
+<div>
+<div class="calc-field">
+<label><span data-i18n="t41">Gewenste nieuwe volgers per maand</span> <span class="val" id="followersVal">200</span></label>
+<input id="followersInput" max="800" min="150" step="10" type="range" value="200"/>
+</div>
+<div class="calc-field">
+<label><span data-i18n="t42">Geschatte advertentiekosten per volger</span> <span class="val" id="perFollowerVal">€8</span></label>
+<input id="perFollowerInput" max="20" min="0.5" step="0.5" type="range" value="8"/>
+<p class="calc-note" style="margin-top:10px;"><span data-i18n="t43">Voor een echt geïnteresseerde volger ben je via betaalde Instagram-advertenties al snel €8–€10 kwijt. GrowthSourced kost €24,99 per maand inclusief btw, zonder opstartkosten, en de eerste 7 dagen zijn gratis.</span></p>
+</div>
+</div>
+<div class="calc-result">
+<div class="rlabel"><span data-i18n="t44">Kosten om dit aantal volgers te krijgen</span></div>
+<div class="calc-sub has-bar"><span><span data-i18n="t44a">Via Instagram-advertenties</span></span><span id="adCostOut"><span data-i18n="t45">€ 1.600 / maand</span></span><span aria-hidden="true" class="calc-bar"><i id="adBar" style="width:100%"></i></span></div>
+<div class="calc-sub has-bar"><span>Via GrowthSourced</span><span id="scalelinkCostOut"><span data-i18n="t46">€ 24,99 / maand</span></span><span aria-hidden="true" class="calc-bar is-us"><i id="slBar" style="width:15.6%"></i></span></div>
+<div class="calc-sub" style="border-top:2px solid var(--mint); margin-top:6px; padding-top:14px;"><span><strong><span data-i18n="t47">Besparing per maand</span></strong></span><span id="savingsOut"><strong><span data-i18n="t48">€ 1.575,01</span></strong></span></div>
+<div class="calc-sub"><span><strong><span data-i18n="t49">Besparing per jaar</span></strong></span><span id="savingsYearOut"><strong><span data-i18n="t50">€ 18.900,12</span></strong></span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-tint" id="werkwijze">
+<div class="wrap">
+<div class="split">
+<div class="section-head">
+<h2><span data-i18n="t51">Zo werkt het</span></h2>
+<p class="lede center"><span data-i18n="t52">Je installeert de extensie, stelt je doelgroep in en de groei loopt via je eigen browser. Jij richt je op je content en op het contact met je nieuwe volgers.</span></p>
+</div>
+<div class="process-grid timeline">
+<div aria-hidden="true" class="tl-rail"><i class="tl-fill"></i><b class="tl-tip"></b></div>
+<div class="pstep"><div class="num">1</div><div><h3><span data-i18n="t53">Installeer de extensie</span></h3><p><span data-i18n="t54">Voeg GrowthSourced toe aan Google Chrome en start je gratis proefweek. Je Instagram-wachtwoord deel je met niemand: de extensie werkt in je eigen browser.</span></p></div></div>
+<div class="pstep"><div class="num">2</div><div><h3><span data-i18n="t55">Stel je doelgroep in</span></h3><p><span data-i18n="t56">Je geeft aan wie je wilt bereiken, op interesses, locatie en vergelijkbare accounts, en de extensie zoekt de profielen die daarbij passen.</span></p></div></div>
+<div class="pstep"><div class="num">3</div><div><h3><span data-i18n="t59">Volgen, liken en ontvolgen</span></h3><p><span data-i18n="t60">De extensie volgt en liket profielen uit je doelgroep en ontvolgt wie niet terugvolgt. Verspreid over de week komen er zo echte, relevante volgers bij.</span></p><p class="pstep-win"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg><span data-i18n="t60c">Meer volgers stralen betrouwbaarheid uit</span></p></div></div>
+<div class="pstep"><div class="num">4</div><div><h3><span data-i18n="t61">Targeting bijstellen</span></h3><p><span data-i18n="t62">Merk je dat een bepaalde doelgroep beter reageert? Dan pas je je instellingen aan en richt de extensie zich daarop.</span></p></div></div>
+<div class="pstep"><div class="num">5</div><div><h3><span data-i18n="t63">Jij legt het contact</span></h3><p><span data-i18n="t64">Je nieuwe volgers passen bij je bedrijf, dus je benadert precies de juiste mensen.</span></p><p class="pstep-win"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg><span data-i18n="t64c">Meer kans op nieuwe klanten</span></p></div></div>
+<div class="pstep"><div class="num">6</div><div><h3><span data-i18n="t64a">Groei in beeld</span></h3><p><span data-i18n="t64b">Je ziet per maand hoeveel volgers erbij kwamen, zodat je precies weet wat het je oplevert.</span></p></div></div>
+</div>
+</div>
+</div>
+</section>
+<section id="doelgroep">
+<div class="wrap">
+<div class="section-head"><h2><span data-i18n="t65">Geschikt voor</span></h2></div>
+<div class="audience-grid quad-grid">
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"></path><path d="M4 9v11h16V9"></path><path d="M9.5 20v-6h5v6"></path><path d="M3 9h18"></path></svg></div>
+<h3><span data-i18n="aud1_h">Lokale bedrijven</span></h3><p><span data-i18n="aud1_p">Kapper, restaurant of sportschool: groei bij mensen in je eigen stad of regio.</span></p>
+</div>
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></div>
+<h3><span data-i18n="aud2_h">Webshops &amp; merken</span></h3><p><span data-i18n="aud2_p">Bereik mensen die al interesse hebben in jouw producten, zonder advertentiebudget.</span></p>
+</div>
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="12.5" rx="2.5" width="18" x="3" y="7.5"></rect><circle cx="12" cy="13.75" r="3.25"></circle><path d="M8.5 7.5L10 5h4l1.5 2.5"></path></svg></div>
+<h3><span data-i18n="aud3_h">Creators &amp; influencers</span></h3><p><span data-i18n="aud3_p">Een groter, relevant publiek maakt je interessanter voor samenwerkingen met merken.</span></p>
+</div>
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"></path></svg></div>
+<h3><span data-i18n="aud4_h">Coaches &amp; personal brands</span></h3><p><span data-i18n="aud4_p">Meer bekendheid voor jou als gezicht van je merk, bij mensen die bij je aanbod passen.</span></p>
+</div>
+</div>
+</div>
+<div class="niches">
+<div class="wrap"><p class="niches-label"><span data-i18n="nc0">Groei binnen jouw niche</span></p></div>
+<div class="niches-marquee">
+<ul class="niches-track">
+<li><span data-i18n="nc1">horeca</span></li>
+<li><span data-i18n="nc2">beauty</span></li>
+<li><span data-i18n="nc3">fitness</span></li>
+<li><span data-i18n="nc4">mode</span></li>
+<li><span data-i18n="nc5">interieur</span></li>
+<li><span data-i18n="nc6">food</span></li>
+<li><span data-i18n="nc7">reizen</span></li>
+<li><span data-i18n="nc8">coaching</span></li>
+<li><span data-i18n="nc9">webshops</span></li>
+<li><span data-i18n="nc10">creators</span></li>
+<li><span data-i18n="nc11">wellness</span></li>
+<li><span data-i18n="nc12">lokaal</span></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="section-tint" id="resultaten">
+<div class="wrap">
+<div class="section-head">
+<h2><span data-i18n="t72">Zo kan je groei eruitzien</span></h2>
+<p class="lede center"><span data-i18n="t73">Een voorbeeld van een zakelijk account over vier weken, met concrete cijfers in plaats van vage inschattingen.</span></p>
+</div>
+
+<div class="report">
+<div class="report-top">
+<div class="rt-id"><span aria-hidden="true" class="rt-mark"><svg fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="7" cy="12" r="3"></circle><circle cx="17" cy="6" r="3"></circle><circle cx="17" cy="18" r="3"></circle><path d="M9.6 10.6l4.8-3.2M9.6 13.4l4.8 3.2"></path></svg></span><div><strong><span data-i18n="rp_title">Maandrapport</span></strong><span><span data-i18n="rp_sub">Voorbeeld · zakelijk account</span></span></div></div>
+<span class="rt-period"><span data-i18n="rp_period">Afgelopen 4 weken</span></span>
+</div>
+<div class="report-grid">
+<div>
+<div class="stat"><div class="stat-label"><span data-i18n="t74">Nieuwe volgers</span></div><div class="stat-value"><span class="count" data-to="412">412</span><span class="stat-delta">+18%</span></div></div>
+<p class="range-note"><span data-i18n="t78">Een voorbeeld. Hoe snel je groeit, hangt af van je niche, je content en je doelgroep.</span></p>
+</div>
+<div class="report-chart">
+<h3 class="rc-title"><span data-i18n="rp_chart">Nieuwe volgers per dag</span></h3>
+<div class="day-chart" id="dayChart" role="img"></div>
+</div>
+</div>
+<div class="report-reach">
+<h3 class="rc-title"><span data-i18n="rp_reach">Bereik &amp; interactie</span></h3>
+<div class="rr-grid">
+<div class="rr-tile">
+<div class="rr-head"><span class="rr-label"><span data-i18n="rp_reach1">Accounts bereikt</span></span><span class="stat-delta">+24%</span></div>
+<div class="rr-val"><span class="count" data-to="21480">21.480</span></div>
+<svg aria-hidden="true" class="rr-spark" preserveAspectRatio="none" viewBox="0 0 160 40"><path class="rr-area" d="M0,34 C18,32 30,30 46,27 C62,24 74,26 92,19 C110,12 126,13 142,8 L160,4 L160,40 L0,40 Z"></path><path class="rr-line" d="M0,34 C18,32 30,30 46,27 C62,24 74,26 92,19 C110,12 126,13 142,8 L160,4"></path></svg>
+</div>
+<div class="rr-tile">
+<div class="rr-head"><span class="rr-label"><span data-i18n="rp_reach2">Interacties</span></span></div>
+<div class="rr-val">+15%</div>
+<p class="rr-sub"><span data-i18n="rp_reach2s">Meer likes, reacties, opslagen en shares dan vorige maand</span></p>
+<svg aria-hidden="true" class="rr-spark" preserveAspectRatio="none" viewBox="0 0 160 40"><path class="rr-area" d="M0,32 C16,31 28,26 44,27 C60,28 72,21 90,20 C108,19 120,14 138,12 L160,7 L160,40 L0,40 Z"></path><path class="rr-line" d="M0,32 C16,31 28,26 44,27 C60,28 72,21 90,20 C108,19 120,14 138,12 L160,7"></path></svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="section-head"><h2><span data-i18n="t82">Dit zit erin</span></h2></div>
+<div class="included">
+<div class="inc-item"><span class="tick"><svg fill="none" stroke="#fff" stroke-width="2.6" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span><p><span data-i18n="t83">De GrowthSourced-extensie voor Google Chrome, met alle functies en updates.</span></p></div>
+<div class="inc-item"><span class="tick"><svg fill="none" stroke="#fff" stroke-width="2.6" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span><p><span data-i18n="t84">Organische volgers die passen bij je merk, je aanbod en je locatie.</span></p></div>
+<div class="inc-item"><span class="tick"><svg fill="none" stroke="#fff" stroke-width="2.6" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span><p><span data-i18n="t85">Werkt in je eigen browser: je Instagram-wachtwoord deel je met niemand, ook niet met ons.</span></p></div>
+<div class="inc-item"><span class="tick"><svg fill="none" stroke="#fff" stroke-width="2.6" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span><p><span data-i18n="t87">Hulp via WhatsApp of e-mail als je ergens niet uitkomt.</span></p></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="section-head">
+<h2><span data-i18n="t91">Meer dan alleen een getal</span></h2>
+<p class="lede center"><span data-i18n="t92">Het aantal volgers is geen doel op zich — meer relevante volgers vertaalt zich direct naar meer naamsbekendheid, en dat werkt breder door dan alleen verkoop.</span></p>
+</div>
+<div class="audience-grid trio-grid">
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></div>
+<h3><span data-i18n="t93">Potentiële klanten onder je volgers</span></h3><p><span data-i18n="t94">Je nieuwe volgers passen bij wat je aanbiedt. Stuur je ze een bericht, dan komt dat bij de juiste mensen terecht.</span></p>
+</div>
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"></path></svg></div>
+<h3><span data-i18n="t95">Herkenbaarheid als persoon</span></h3><p><span data-i18n="t96">Een groter, relevant publiek zorgt dat mensen je al herkennen, nog voordat ze je echt leren kennen.</span></p>
+</div>
+<div class="aud-card">
+<div class="chip"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="7" width="7" x="3" y="4"></rect><rect height="7" width="7" x="14" y="4"></rect><rect height="7" width="7" x="3" y="15"></rect><rect height="7" width="7" x="14" y="15"></rect></svg></div>
+<h3><span data-i18n="t97">Geloofwaardigheid als bedrijf</span></h3><p><span data-i18n="t98">Voor bedrijfsaccounts wekt een groeiend publiek vertrouwen bij nieuwe klanten en partners — je merk oogt gevestigder.</span></p>
+</div>
+</div>
+</div>
+</section>
+<section class="section-tint" id="tarieven">
+<div class="wrap">
+<div class="section-head">
+<h2><span data-i18n="t99">Eén vaste prijs</span></h2>
+<p class="lede center"><span data-i18n="t100">Geen pakketten en geen opstartkosten: iedereen krijgt alle functies voor hetzelfde bedrag. Probeer de extensie eerst 7 dagen gratis.</span></p>
+</div>
+<div class="price-card">
+<div class="price-main">
+<span class="pf-label"><span data-i18n="pf_label">Alles inbegrepen</span></span>
+<p class="pf-line"><span class="pf-amount"><span data-i18n="pf_amount">€24</span><span class="pf-cents" data-i18n="pf_cents">,99</span></span> <span class="pf-unit"><span data-i18n="pf_unit">per maand, incl. btw</span></span></p>
+<p class="pf-sub"><span data-i18n="pf_sub">De eerste 7 dagen zijn gratis. Zeg je op tijdens je proefweek, dan betaal je niets.</span></p>
+</div>
+<div class="price-feats">
+<div class="pfeat pfeat-guarantee"><span class="pfeat-ico"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg></span><div><h3><span data-i18n="pf_g_h">7 dagen gratis proberen</span></h3><p><span data-i18n="pf_g_p">Probeer de extensie een week lang gratis, met alle functies. Zeg je in die week op, dan betaal je niets.</span></p></div></div>
+<div class="pfeat"><span class="pfeat-ico"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><div><h3><span data-i18n="t101">Alle functies</span></h3><p><span data-i18n="t102">Geen losse pakketten of extra's: iedereen krijgt de volledige extensie.</span></p></div></div>
+<div class="pfeat"><span class="pfeat-ico"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><div><h3><span data-i18n="t103">Maandelijks opzegbaar</span></h3><p><span data-i18n="t104">Je zit nergens aan vast: je abonnement loopt per maand en je kunt elke maand opzeggen.</span></p></div></div>
+<a class="btn btn-primary btn-lg" href="#start"><span data-i18n="pr_cta">Houd me op de hoogte</span></a>
+</div>
+</div>
+<p class="setup-note"><span data-i18n="t107">De extensie is binnenkort beschikbaar in de Chrome Web Store. Laat het ons weten, dan hoor je het als eerste.</span></p>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="split">
+<div class="section-head"><h2><span data-i18n="t112">Veiligheid staat voorop</span></h2></div>
+<div class="trust-grid">
+<div class="trust-item">
+<span aria-hidden="true" class="trust-ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><rect height="11" rx="2.5" width="16" x="4" y="10"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path><path d="M12 14.5v2.5"></path></svg></span>
+<h3><span data-i18n="t113">De sleutels blijven bij jou</span></h3>
+<p><span data-i18n="t114">De extensie werkt in je eigen browser, op je eigen Instagram. Je deelt je wachtwoord met niemand, ook niet met ons.</span></p>
+</div>
+<div class="trust-item">
+<span aria-hidden="true" class="trust-ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg></span>
+<h3><span data-i18n="t115">Geen bots, geen gekochte volgers</span></h3>
+<p><span data-i18n="t116">Uitsluitend echte profielen binnen jouw doelgroep, zonder kunstmatige interacties.</span></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="faq">
+    <div class="wrap">
+      <div class="section-head faq-head"><h2><span data-i18n="f0">Veelgestelde vragen</span></h2></div>
+      <div class="faq-groups">
+        <div class="faq-col">
+          <div class="faq-group">
+            <h3 class="faq-label"><span data-i18n="f1">Over de aanpak</span></h3>
+            <details><summary><span data-i18n="f_when_q">Wanneer is de extensie beschikbaar?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_when_a">Binnenkort: we leggen de laatste hand aan de extensie. Laat het ons weten via WhatsApp of mail, dan hoor je het als eerste zodra hij in de Chrome Web Store staat.</span></div></details>
+            <details><summary><span data-i18n="f_org_q">Zijn het echte, organische volgers?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_org_a">Ja. Het zijn echte mensen uit je doelgroep die er zelf voor kiezen om je te volgen. Ze zijn niet gekocht en niet binnengehaald met advertenties.</span></div></details>
+            <details><summary><span data-i18n="f_gar_q">Hoeveel nieuwe volgers krijg ik per maand?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_gar_a">Dat hangt af van je niche, je content en je doelgroep. In je gratis proefweek zie je zelf wat de extensie voor jouw account doet.</span></div></details>
+            <details><summary><span data-i18n="f_ads_q">Moet ik adverteren op Instagram?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_ads_a">Nee. Je hoeft geen advertentiebudget vrij te maken. De groei komt uit gerichte targeting van relevante profielen, niet uit betaalde campagnes.</span></div></details>
+          </div>
+          <div class="faq-group">
+            <h3 class="faq-label"><span data-i18n="f1b">Over je doelgroep</span></h3>
+            <details><summary><span data-i18n="f2">Voor welk soort account werkt dit?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f3">Voor zakelijke en creator-accounts: lokale bedrijven, webshops en merken, creators en influencers, coaches en personal brands. In je gratis proefweek zie je zelf wat het voor jouw account oplevert.</span></div></details>
+            <details><summary><span data-i18n="f4">Hoe stel ik mijn doelgroep in?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f5">In de extensie geef je aan op welke interesses, locaties en vergelijkbare accounts je je richt.</span></div></details>
+            <details><summary><span data-i18n="f6">Kan ik mijn doelgroep later nog aanpassen?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f7">Ja, altijd. Verschuift je focus, bijvoorbeeld door een nieuw product of een andere regio, dan pas je je doelgroep in de extensie aan.</span></div></details>
+          </div>
+        </div>
+        <div class="faq-col">
+          <div class="faq-group">
+            <h3 class="faq-label"><span data-i18n="f8">Over je account</span></h3>
+            <details><summary><span data-i18n="f9">Wat moet ik zelf nog doen?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f10">Twee dingen: blijven posten zoals je gewend bent, en zelf contact zoeken met nieuwe volgers die interessant voor je zijn. De extensie zorgt dat de juiste mensen je gaan volgen; het gesprek met hen voer je zelf.</span></div></details>
+            <details><summary><span data-i18n="f11">Hoe zit het met mijn inloggegevens?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f12">Die deel je met niemand, ook niet met ons. De extensie werkt in je eigen Chrome-browser, terwijl je zelf bent ingelogd op Instagram.</span></div></details>
+            <details><summary><span data-i18n="f_dev_q">Werkt het ook op mijn telefoon?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_dev_a">De extensie werkt in Google Chrome op je computer. Op je telefoon gebruik je Instagram gewoon zoals altijd.</span></div></details>
+            <details><summary><span data-i18n="f13">Wat gebeurt er als ik stop?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f14">Dan zeg je je abonnement op; het stopt aan het eind van de lopende maand. De volgers die je in die tijd hebt opgebouwd, blijven gewoon van jou.</span></div></details>
+          </div>
+          <div class="faq-group">
+            <h3 class="faq-label"><span data-i18n="f15">Over het abonnement</span></h3>
+            <details><summary><span data-i18n="f16">Wat kost het?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f17">€24,99 per maand, inclusief btw. Er zijn geen opstartkosten en de eerste 7 dagen zijn gratis.</span></div></details>
+            <details><summary><span data-i18n="f18">Hoe lang loopt een abonnement?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f19">Per maand, en het verlengt automatisch. Je kunt elke maand opzeggen.</span></div></details>
+            <details><summary><span data-i18n="f_nda_q">Hoe werkt de gratis proefweek?</span><span class="plus">+</span></summary>
+              <div class="faq-a"><span data-i18n="f_nda_a">De eerste 7 dagen gebruik je de extensie gratis, met alle functies. Zeg je op voordat je proefweek voorbij is, dan betaal je niets. Anders loopt je abonnement door voor €24,99 per maand inclusief btw.</span></div></details>
+          </div>
+        </div>
+      </div>
+      <div class="faq-contact">
+        <p><span data-i18n="faq_more">Staat je vraag er niet bij? Stuur ons gerust een bericht.</span></p>
+        <a class="btn btn-primary faq-wa" data-i18n-attr="a2" href="https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie."><span data-i18n="faq_btn">Stel je vraag via WhatsApp</span></a>
+      </div>
+    </div>
+  </section>
+<section id="analyse">
+<div class="wrap">
+<div class="final-band">
+<span class="fb-eyebrow"><i></i><span data-i18n="cta_eb">Binnenkort beschikbaar</span></span>
+<h2><span data-i18n="cta_h1">Ontdek wat Instagram</span> <em><span data-i18n="cta_h2">voor jou</span></em> <span data-i18n="cta_h3">kan opleveren</span></h2>
+<p class="lede center"><span data-i18n="cta_lede">De GrowthSourced-extensie voor Google Chrome is bijna klaar. Laat ons weten dat je interesse hebt, dan kun je als eerste je gratis proefweek starten.</span></p>
+<ul class="fb-perks">
+<li><span data-i18n="cta_p1">Alle functies</span></li>
+<li><span data-i18n="cta_p2">Eerste 7 dagen gratis</span></li>
+<li><span data-i18n="cta_p3">Maandelijks opzegbaar</span></li>
+</ul>
+<div class="booking-card bk st" id="start">
+<div class="bk-info">
+<img alt="" class="bk-logo" height="44" src="assets/logo/growthsourced-logo-icon-transparant.svg" width="44"/>
+<p class="bk-who">GrowthSourced</p>
+<h3 class="bk-title"><span data-i18n="st_title">Binnenkort beschikbaar</span></h3>
+<p class="bk-desc"><span data-i18n="st_desc">De GrowthSourced-extensie voor Google Chrome is bijna klaar. Laat het ons weten, dan hoor je het als eerste.</span></p>
+<ul class="bk-meta">
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"></rect><path d="M12 8v13M3 12h18M12 8c-2-3-6-3-6 0h6zm0 0c2-3 6-3 6 0h-6z"></path></svg><span data-i18n="st_m1">7 dagen gratis</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M14.8 9.2a3.6 3.6 0 1 0 0 5.6M7.5 11h5M7.5 13h5"></path></svg><span data-i18n="st_m2">Daarna €24,99 p/m incl. btw</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 8.5h8.2M9 13.8l-4.2 4.8M15 13.8l1.8 7"></path></svg><span data-i18n="st_m3">Voor Google Chrome</span></li>
+</ul>
+</div>
+<div class="bk-form st-steps">
+<ol class="st-list">
+<li><span class="st-n" aria-hidden="true">1</span><div><strong><span data-i18n="st_s1h">Laat het ons weten</span></strong><p><span data-i18n="st_s1p">Stuur ons een berichtje via WhatsApp of mail. Meer hoeven we niet te weten.</span></p></div></li>
+<li><span class="st-n" aria-hidden="true">2</span><div><strong><span data-i18n="st_s2h">Je hoort het als eerste</span></strong><p><span data-i18n="st_s2p">Zodra de extensie in de Chrome Web Store staat, sturen we je de link.</span></p></div></li>
+<li><span class="st-n" aria-hidden="true">3</span><div><strong><span data-i18n="st_s3h">Start je gratis week</span></strong><p><span data-i18n="st_s3p">Installeer de extensie en probeer alles 7 dagen gratis. Daarna €24,99 per maand incl. btw.</span></p></div></li>
+</ol>
+<a class="btn btn-primary btn-lg bk-submit" data-i18n-attr="a12" href="https://wa.me/31615259985?text=Hoi%20GrowthSourced!%20Laat%20me%20weten%20wanneer%20de%20Chrome-extensie%20beschikbaar%20is." rel="noopener" target="_blank"><span data-i18n="st_submit">Houd me op de hoogte via WhatsApp</span></a>
+<p class="bnote"><span data-i18n="st_note">Liever per mail? Stuur een berichtje naar</span> <a href="mailto:info@growthsourced.com?subject=Chrome-extensie">info@growthsourced.com</a></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="ref-sec" id="doorverwijzen">
+<div class="wrap">
+<div class="ref">
+<div class="ref-intro">
+<p class="ref-eyebrow"><span data-i18n="rf_eyebrow">Doorverwijzen</span></p>
+<h2><span data-i18n="rf_h">Verwijs door en krijg een maand gratis</span></h2>
+<p class="ref-p"><span data-i18n="rf_p">Ben je tevreden over je groei en ken je een ondernemer, merk of creator die ook wil groeien? Stuur ze naar GrowthSourced. Worden ze betalend abonnee, dan krijg jij een maand gratis.</span></p>
+<a class="btn btn-primary ref-btn" data-i18n-attr="a10" href="https://wa.me/31615259985?text=Hoi%20GrowthSourced%21%20Ik%20wil%20iemand%20doorverwijzen.%20Naam%20en%20Instagram-account%3A%20" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 32 32" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" d="M16 3.6A12.4 12.4 0 0 0 5.3 22.3L3.6 28.4l6.3-1.6A12.4 12.4 0 1 0 16 3.6z"/></svg><span data-i18n="rf_btn">Iemand doorverwijzen via WhatsApp</span></a>
+<p class="ref-note"><span data-i18n="rf_note">Geldt voor abonnees van GrowthSourced. Je gratis maand gaat in na de eerste betaalde maand van je nieuwe abonnee.</span></p>
+</div>
+<ol class="ref-steps">
+<li><span class="ref-n" aria-hidden="true">1</span><div><h3><span data-i18n="rf_s1h">Tip ons een bedrijf</span></h3><p><span data-i18n="rf_s1p">Stuur ons via WhatsApp de naam en het Instagram-account van het bedrijf dat je aanraadt, en het e-mailadres van je eigen abonnement.</span></p></div></li>
+<li><span class="ref-n" aria-hidden="true">2</span><div><h3><span data-i18n="rf_s2h">Zij worden abonnee</span></h3><p><span data-i18n="rf_s2p">Ze starten hun gratis proefweek. Gaat hun abonnement daarna door, dan telt de doorverwijzing.</span></p></div></li>
+<li><span class="ref-n is-gift" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-3-6-3-6 0h6zm0 0c2-3 6-3 6 0h-6z"/></svg></span><div><h3><span data-i18n="rf_s3h">Jij krijgt een maand gratis</span></h3><p><span data-i18n="rf_s3p">Je volgende maand bij GrowthSourced kost je niets. Verwijs je meer mensen door, dan krijg je per nieuwe abonnee een maand.</span></p></div></li>
+</ol>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot-grid">
+<div class="foot-brand">
+<a class="wordmark" href="#top"><span class="mark"><svg fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="7" cy="12" r="3"></circle><circle cx="17" cy="6" r="3"></circle><circle cx="17" cy="18" r="3"></circle><path d="M9.6 10.6l4.8-3.2M9.6 13.4l4.8 3.2"></path></svg></span>GrowthSourced</a>
+<p><span data-i18n="foot_tag">Gerichte groei van je Instagram, met echte volgers die bij je merk passen.</span></p>
+<a class="foot-ig" data-i18n-attr="a11" href="https://www.instagram.com/growthsourced" rel="noopener" target="_blank" aria-label="GrowthSourced op Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" class="dot"></circle></svg></a>
+</div>
+<div class="foot-col">
+<h3><span data-i18n="foot_nav">Op deze pagina</span></h3>
+<ul class="foot-links">
+<li><a href="#werkwijze"><span data-i18n="t151">Werkwijze</span></a></li>
+<li><a href="#resultaten"><span data-i18n="foot_l2">Resultaten</span></a></li>
+<li><a href="#tarieven"><span data-i18n="foot_l3">Prijs</span></a></li>
+<li><a href="#faq"><span data-i18n="t152">Veelgestelde vragen</span></a></li>
+<li><a href="#doorverwijzen"><span data-i18n="foot_l5">Doorverwijzen</span></a></li>
+</ul>
+</div>
+<div class="foot-col">
+<h3><span data-i18n="foot_contact">Contact</span></h3>
+<ul class="foot-links">
+<li><a class="foot-wa" data-i18n-attr="a2" href="https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie."><span>WhatsApp</span> <span class="foot-tel">+31 6 15259985</span></a></li>
+<li><a href="mailto:info@growthsourced.com">info@growthsourced.com</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap foot-bottom"><p class="foot-copy"><span data-i18n="t150">© 2026 GrowthSourced. Alle rechten voorbehouden.</span></p><ul class="foot-legal"><li><a href="juridisch/privacy.html"><span data-i18n="foot_priv">Privacyverklaring</span></a></li><li><a href="juridisch/voorwaarden.html"><span data-i18n="foot_terms">Algemene voorwaarden</span></a></li><li><a href="juridisch/cookies.html"><span data-i18n="foot_cook">Cookies</span></a></li></ul></div>
+</footer>
+<!-- zwevende WhatsApp-knop (12 november 2026, op verzoek): rechtsonder, verschijnt na de hero -->
+<a class="wa-float" data-i18n-attr="a2 a7" href="https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie." aria-label="Chat via WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="wa-ring" d="M16 3.6A12.4 12.4 0 0 0 5.3 22.3L3.6 28.4l6.3-1.6A12.4 12.4 0 1 0 16 3.6z"/><path class="wa-tel" d="M11.7 9.6c.3 0 .6 0 .8.5l1.1 2.6c.1.3 0 .6-.2.8l-.8.9c-.2.2-.2.5 0 .8.6 1 1.4 1.9 2.3 2.6.8.6 1.5 1 2.3 1.3.3.1.6 0 .8-.2l.9-1.1c.2-.3.5-.3.8-.2l2.5 1.2c.3.1.5.3.5.6 0 .9-.4 1.9-1.2 2.4-.8.5-1.9.7-3.2.3-1.6-.5-3.3-1.4-4.8-2.9-1.6-1.6-2.6-3.3-3-4.9-.3-1.3 0-2.4.6-3.1.4-.5.9-.7 1.6-.6z"/></svg></a>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/animations.js"></script>
+</body>
+</html>
