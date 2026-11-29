@@ -141,7 +141,6 @@ input[type="range"]::-moz-range-thumb{ width:22px; height:22px; border-radius:50
 .problem-row h3{ margin-bottom:6px; }
 .problem-row p{ color:var(--ink-soft); font-size:0.95rem; }
 
-/* klantenstrook: zie "klanten" in de laag Ontwerp 2.0 onderaan */
 
 section{ padding:64px 0; }
 .section-tint{ background:var(--mint-light); }
@@ -1015,51 +1014,11 @@ footer{ padding:72px 0 28px; }
   .faq-contact .faq-wa{ width:100%; justify-content:center; }
 }
 
-/* klanten (28 oktober): hun profielfoto's als ronde bolletjes met een indigo ring (dezelfde ring als om de avatar in de
-   hero), in een strook die langzaam doorloopt (ongeveer 28 px per seconde), ook als je erop wijst (op verzoek, 29 oktober).
-   animations.js zet de set dubbel en voegt .is-looping toe; met "minder beweging" staan ze stil in rijen.
-   Afscherming: geen namen, geen links, één beeldbestand met de vakjes door elkaar en gespiegeld, één label via ATTR a6,
-   noimageindex, robots.txt en _headers (zie CLAUDE.md). */
-.clients{ padding:10px 0 34px; -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; }
-.clients-label{ text-align:center; font-size:.86rem; color:var(--ink-soft); margin:0 0 16px; text-wrap:balance; }
-.clients-marquee{ overflow:hidden; }
-.clients-track{ list-style:none; margin:0 auto; padding:4px 16px; display:flex; flex-wrap:wrap; justify-content:center; gap:16px 22px; max-width:1100px; }
-.clients-track li{ flex:none; width:84px; height:84px; padding:3px; border-radius:50%;
-  background:conic-gradient(from 210deg, var(--mint), #C4BDFF, var(--mint-dark), #8C82FF, var(--mint)); }
-/* het beeld is één vakje uit strook.webp: daarin staan alle klanten door elkaar en gespiegeld (tools/klanten-strook.py).
-   --x/--y op het bolletje kiezen het vakje, --cols/--rows op de lijst geven de maat van het raster, en scaleX(-1)
-   spiegelt het vakje terug. Zo staan er geen losse klantlogo's online en geen bestandsnamen per klant in de pagina. */
-.clients-track li::before{ content:''; display:block; box-sizing:border-box; width:100%; height:100%; border-radius:50%; border:3px solid var(--cream);
-  background:url("../clients/strook.webp") no-repeat;
-  background-size:calc(var(--cols) * 100%) calc(var(--rows) * 100%);
-  background-position:calc(var(--x) * 100% / (var(--cols) - 1)) calc(var(--y) * 100% / (var(--rows) - 1));
-  transform:scaleX(-1); }
-.clients-track li{ -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
-.clients-track .dup{ display:none; }
-.clients-marquee.is-looping{ -webkit-mask-image:linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-  mask-image:linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.clients-marquee.is-looping .clients-track{ flex-wrap:nowrap; justify-content:flex-start; width:max-content; max-width:none; padding:4px 0;
-  animation:clients-scroll 75s linear infinite; }
-.clients-marquee.is-looping .clients-track .dup{ display:block; }
-/* één set verder = 50% van de strook plus een halve tussenruimte, zodat de lus naadloos is */
-@keyframes clients-scroll{ to{ transform:translateX(calc(-50% - 11px)); } }
 /* onder 1000px staat de telefoon onderaan de hero, die alles daarbuiten afsnijdt: een kortere schaduw voorkomt een harde rand */
 @media (max-width:999px){
   .phone{ box-shadow:0 30px 56px -36px rgba(23,21,43,.7), 0 16px 34px -24px rgba(69,57,201,.55); }
 }
-@media (max-width:600px){
-  .clients{ padding:4px 0 26px; }
-  .clients-track{ gap:12px 16px; }
-  .clients-track li{ width:66px; height:66px; padding:2.5px; }
-  .clients-track li::before{ border-width:2.5px; }
-  @keyframes clients-scroll{ to{ transform:translateX(calc(-50% - 8px)); } }
-}
-@media (prefers-reduced-motion:reduce){
-  .clients-marquee.is-looping{ -webkit-mask-image:none; mask-image:none; }
-  .clients-marquee.is-looping .clients-track{ animation:none; flex-wrap:wrap; justify-content:center; width:auto; max-width:1100px; padding:4px 16px; }
-  .clients-marquee.is-looping .clients-track .dup{ display:none; }
-}
-/* de niche-strook staat sinds 28 oktober onderaan "Geschikt voor" (onder de hero staat nu de klantenstrook) */
+/* de niche-strook staat onderaan "Geschikt voor" */
 #doelgroep .niches{ padding:56px 0 0; }
 @media (max-width:600px){ #doelgroep .niches{ padding-top:40px; } }
 

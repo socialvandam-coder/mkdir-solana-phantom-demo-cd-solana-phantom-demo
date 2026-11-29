@@ -47,8 +47,7 @@ window.SL = (function(){
     t19: ["+0 deze maand", "+0 this month"],
     lc_list: ["Nieuwe volgers", "New followers"],
 
-    // ── Klantenstrook onder de hero (profielfoto's van klanten, zonder namen: zie CLAUDE.md) ──
-    cl_label: ["Deze bedrijven groeien al met GrowthSourced", "These businesses are already growing with GrowthSourced"],
+    // ── Hero-kaartjes ──
     hv_aud: ["Jouw doelgroep", "Your audience"],
     hv_aud1: ["Fitness", "Fitness"],
     hv_aud2: ["Food", "Food"],
@@ -293,7 +292,6 @@ window.SL = (function(){
     a7: ["aria-label", "Chat via WhatsApp", "Chat on WhatsApp"],  // zwevende WhatsApp-knop rechtsonder
     a10: ["href", "https://wa.me/31615259985?text=Hoi%20GrowthSourced%21%20Ik%20wil%20iemand%20doorverwijzen.%20Naam%20en%20Instagram-account%3A%20", "https://wa.me/31615259985?text=Hi%20GrowthSourced%21%20I%27d%20like%20to%20refer%20someone.%20Name%20and%20Instagram%20account%3A%20"],  // WhatsApp-knop bij doorverwijzen
     a11: ["aria-label", "GrowthSourced op Instagram", "GrowthSourced on Instagram"],  // Instagram-icoon in de footer
-    a6: ["aria-label", "Profielfoto's van klanten van GrowthSourced", "Profile pictures of GrowthSourced clients"]   // klantenstrook (één label, geen bedrijfsnamen)
   };
   var UI = {
     nl: { locale:'nl-NL', perMonth:' / maand', thisMonth:'deze maand', hourSuffix:' uur',
