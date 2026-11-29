@@ -285,3 +285,13 @@ SL.on(function(){
 
 // ?lang=en in the address opens the English version
 if (/[?&]lang=en\b/.test(location.search)) SL.set('en');
+
+(function(){
+  // Aankondigingsbalk bovenaan: op telefoons vult de hero precies het eerste scherm onder de menubalk (style.css, --hdr).
+  // De balk staat daarboven, dus zijn hoogte (die per taal en schermbreedte verschilt) gaat er ook af.
+  var bar = document.querySelector('.announce'); if (!bar) return;
+  function set(){ document.documentElement.style.setProperty('--ann', bar.offsetHeight + 'px'); }
+  set();
+  window.addEventListener('resize', set);
+  if (window.SL) SL.on(set);
+})();

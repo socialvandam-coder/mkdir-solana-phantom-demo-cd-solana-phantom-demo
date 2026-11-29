@@ -33,7 +33,6 @@ window.SL = (function(){
     t9: ["Houd me op de hoogte", "Keep me posted"],
 
     // ── Hero + live volgerskaart ──
-    t10: ["4,8 — 200+ tevreden opdrachtgevers", "4.8 — 200+ satisfied clients"],
     t11: ["Van nieuwe volger tot nieuwe klant", "From new follower to new customer"],
     t12a: ["Je Instagram groeit organisch.", "Your Instagram grows organically."],
     t12: ["Met de GrowthSourced-extensie voor Google Chrome laat je je Instagram zelf groeien. Echte mensen uit je doelgroep kiezen ervoor om je te volgen, en ze passen bij jouw merk.", "With the GrowthSourced extension for Google Chrome you grow your Instagram yourself. Real people from your target audience choose to follow you, and they fit your brand."],

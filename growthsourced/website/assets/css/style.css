@@ -1515,3 +1515,8 @@ footer{ padding:72px 0 28px; }
   .faq-groups{ grid-template-rows:auto auto; grid-auto-flow:column; row-gap:30px; }
   .faq-col{ display:contents; }
 }
+
+/* telefoons: de hero vult het eerste scherm onder de aankondigingsbalk én de menubalk (--ann zet main.js) */
+@media (max-width:600px){
+  .hero-main{ --hdr:calc(65px + var(--ann, 0px)); }
+}
