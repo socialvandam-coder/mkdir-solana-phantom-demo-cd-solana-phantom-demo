@@ -24,7 +24,7 @@ Er zit geen betaalsysteem in de website.
 
 `website/extensie.html` (www.growthsourced.com/extensie.html) is een losse pagina met één doel: mensen op de lijst zetten
 voor de extensie, via WhatsApp of mail. Geen menu, alleen het GrowthSourced-logo (gaat naar de hoofdsite) en steeds dezelfde knop.
-Opbouw: prijsvergelijking met een bureau, herkenbare problemen, zo werkt het, wat je krijgt + prijs, voor wie, zonder risico,
+Opbouw: prijsvergelijking met een agency, herkenbare problemen, zo werkt het, wat je krijgt + prijs, voor wie, zonder risico,
 vragen en een afsluitende oproep. Op telefoons staat de knop vast onderin. De pagina is alleen in het Nederlands.
 Het WhatsApp-bericht van deze pagina ("Zet me op de lijst voor de Chrome-extensie") wijkt af van de hoofdsite, zodat je ziet
 welke aanmeldingen via de funnel binnenkomen. Gebruik deze link voor advertenties en in je Instagram-bio.
