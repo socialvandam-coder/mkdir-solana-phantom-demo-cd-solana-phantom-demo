@@ -1500,3 +1500,8 @@ footer{ padding:72px 0 28px; }
   .audience-grid.penta-grid{ grid-template-columns:repeat(5, minmax(0,1fr)); }
   .audience-grid.penta-grid > *, .audience-grid.penta-grid > :nth-child(n+4){ grid-column:auto; }
 }
+
+/* prijsvergelijking onder de prijs (bureaus rekenen €200 tot €500 per maand) */
+.price-card .pf-compare{ display:flex; align-items:flex-start; gap:10px; margin:20px 0 0; padding:12px 14px; border-radius:14px;
+  background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); color:rgba(255,255,255,.88); font-size:.92rem; line-height:1.5; max-width:44ch; }
+.price-card .pf-compare svg{ width:18px; height:18px; flex:none; margin-top:2px; color:#C9C3FF; }
