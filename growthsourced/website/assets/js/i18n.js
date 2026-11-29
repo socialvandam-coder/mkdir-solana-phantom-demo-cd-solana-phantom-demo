@@ -79,6 +79,8 @@ window.SL = (function(){
     t24: ["Sterke content verdient een groter publiek — zonder de juiste doelgroep blijft dat bereik uit.", "Strong content deserves a bigger audience — without the right targeting, that reach never comes."],
     t25: ["Volgers kopen is zinloos én riskant.", "Buying followers is pointless and risky."],
     t26: ["Nepaccounts leveren nooit klanten op, en Instagram grijpt in zodra groei er verdacht uitziet.", "Fake accounts never turn into customers, and Instagram takes action the moment growth looks suspicious."],
+    pr_ag_h: ["Een groeibureau inhuren is duur.", "Hiring a growth agency is expensive."],
+    pr_ag_p: ["Voor Instagram-groei betalen bedrijven bij een bureau al snel €200 tot €500 per maand, exclusief btw. Voor veel ondernemers en makers is dat te veel.", "Businesses easily pay an agency €200 to €500 a month for Instagram growth, excluding VAT. For many entrepreneurs and creators, that's too much."],
     t27: ["De meeste automatiseringstools zijn een gok met je account.", "Most automation tools are a gamble with your account."],
     t28: ["Scraping en bot-achtige tools schenden de voorwaarden van Instagram, met accountbeperkingen als mogelijk gevolg.", "Scraping and bot-like tools violate Instagram's terms, which can lead to account restrictions."],
     t29: ["Elke dag actief zijn op Instagram kost meer tijd dan de meeste mensen hebben.", "Being active on Instagram every day takes more time than most people have."],
