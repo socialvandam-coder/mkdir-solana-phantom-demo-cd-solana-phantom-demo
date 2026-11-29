@@ -273,7 +273,7 @@ window.SL = (function(){
     rf_h: ["Verwijs door en krijg een maand gratis", "Refer someone and get a month free"],
     rf_p: ["Ben je tevreden over je groei en ken je een ondernemer, merk of creator die ook wil groeien? Stuur ze naar GrowthSourced. Stappen ze over op Pro, dan krijg jij een maand gratis.", "Happy with your growth and know a business, brand or creator who wants to grow too? Send them to GrowthSourced. If they upgrade to Pro, you get a month free."],
     rf_s1h: ["Geef een Instagram-account door", "Pass on an Instagram account"],
-    rf_s1p: ["Stuur ons via WhatsApp het Instagram-account dat je aanraadt, en je eigen Instagram-account. Geeft de nieuwe klant zelf door via wie die bij ons kwam, dan telt dat ook.", "Send us the Instagram account you recommend on WhatsApp, along with your own Instagram account. If the new customer tells us themselves who referred them, that counts too."],
+    rf_s1p: ["Jij stuurt ons via WhatsApp het Instagram-account dat je aanraadt, samen met je eigen account. Of de nieuwe klant geeft zelf jouw Instagram-account aan ons door. Allebei is goed.", "You send us the Instagram account you recommend on WhatsApp, together with your own account. Or the new customer passes your Instagram account on to us. Either works."],
     rf_s2h: ["Zij stappen over op Pro", "They upgrade to Pro"],
     rf_s2p: ["Ze starten hun gratis proefweek. Stappen ze daarna over op Pro, dan telt de doorverwijzing.", "They start their free trial week. If they upgrade to Pro afterwards, the referral counts."],
     rf_s3h: ["Jij krijgt een maand gratis", "You get a month free"],
