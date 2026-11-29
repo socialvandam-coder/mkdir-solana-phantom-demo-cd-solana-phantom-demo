@@ -140,6 +140,8 @@ window.SL = (function(){
     aud3_p: ["Een groter, relevant publiek maakt je interessanter voor samenwerkingen met merken.", "A bigger, relevant audience makes you more attractive for brand collaborations."],
     aud4_h: ["Coaches & personal brands", "Coaches & personal brands"],
     aud4_p: ["Meer bekendheid voor jou als gezicht van je merk, bij mensen die bij je aanbod passen.", "More recognition for you as the face of your brand, among people who fit your offer."],
+    aud5_h: ["Persoonlijke accounts", "Personal accounts"],
+    aud5_p: ["Wil je zelf meer volgers en meer interactie op je posts? Ook dan groei je met mensen die bij je passen.", "Want more followers and more engagement on your posts? You grow with people who fit you, too."],
 
     // ── #resultaten — Zo ziet een maand groei eruit ──
     t72: ["Zo kan je groei eruitzien", "What your growth can look like"],
@@ -206,7 +208,7 @@ window.SL = (function(){
     f_ads_q: ["Moet ik adverteren op Instagram?", "Do I need to advertise on Instagram?"],
     f_ads_a: ["Nee. Je hoeft geen advertentiebudget vrij te maken. De groei komt uit gerichte targeting van relevante profielen, niet uit betaalde campagnes.", "No. You don't need an ad budget. The growth comes from targeted outreach to relevant profiles, not from paid campaigns."],
     f2: ["Voor welk soort account werkt dit?", "Which kinds of accounts is this for?"],
-    f3: ["Voor zakelijke en creator-accounts: lokale bedrijven, webshops en merken, creators en influencers, coaches en personal brands. In je gratis proefweek zie je zelf wat het voor jouw account oplevert.", "For business and creator accounts: local businesses, webshops and brands, creators and influencers, coaches and personal brands. Your free trial week shows you what it does for your account."],
+    f3: ["Voor zakelijke, creator- én persoonlijke accounts: lokale bedrijven, webshops en merken, creators en influencers, coaches en personal brands, en iedereen die zelf meer volgers en interactie wil. In je gratis proefweek zie je zelf wat het voor jouw account oplevert.", "For business, creator and personal accounts: local businesses, webshops and brands, creators and influencers, coaches and personal brands, and anyone who wants more followers and engagement. Your free trial week shows you what it does for your account."],
     f4: ["Hoe stel ik mijn doelgroep in?", "How do I set up my audience?"],
     f5: ["In de extensie geef je vergelijkbare accounts op, bijvoorbeeld bedrijven of creators in jouw branche. Per account kies je of je hun volgers of de accounts die zij volgen wilt bereiken.", "In the extension you enter similar accounts, for example businesses or creators in your industry. For each account you choose whether to reach their followers or the accounts they follow."],
     f6: ["Kan ik mijn doelgroep later nog aanpassen?", "Can I change my audience later on?"],

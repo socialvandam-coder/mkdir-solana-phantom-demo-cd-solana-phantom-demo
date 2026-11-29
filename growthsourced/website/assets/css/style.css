@@ -1488,3 +1488,15 @@ footer{ padding:72px 0 28px; }
 .st-list p{ margin:0; font-size:.9rem; line-height:1.5; color:var(--ink-soft); }
 .st-steps .bk-submit{ width:100%; }
 .st-steps .bnote a{ color:var(--mint-dark); font-weight:700; }
+
+/* "Geschikt voor" met vijf doelgroepen (29 november 2026, persoonlijke accounts erbij): op tablets drie en twee kaarten
+   (een raster van zes kolommen), op brede schermen vijf naast elkaar */
+@media (min-width:700px){
+  .audience-grid.penta-grid{ grid-template-columns:repeat(6, minmax(0,1fr)); max-width:none; }
+  .audience-grid.penta-grid > *{ grid-column:span 2; }
+  .audience-grid.penta-grid > :nth-child(n+4){ grid-column:span 3; }
+}
+@media (min-width:1100px){
+  .audience-grid.penta-grid{ grid-template-columns:repeat(5, minmax(0,1fr)); }
+  .audience-grid.penta-grid > *, .audience-grid.penta-grid > :nth-child(n+4){ grid-column:auto; }
+}
