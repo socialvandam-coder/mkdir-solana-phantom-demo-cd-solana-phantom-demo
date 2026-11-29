@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>GrowthSourced | Echte volgers voor een tiende van de agencyprijs</title>
-<meta content="Groei organisch op Instagram, met echte volgers en meer interactie. De GrowthSourced Chrome-extensie volgt en liket de volgers van accounts die jij kiest. 7 dagen gratis zonder betaalgegevens, daarna €24,99 per maand incl. btw." name="description"/>
+<meta content="Groei organisch op Instagram, met echte volgers en meer interactie. De GrowthSourced Chrome-extensie staat binnen 1 minuut live en volgt en liket de volgers van accounts die jij kiest. 7 dagen gratis zonder betaalgegevens, daarna €24,99 per maand incl. btw." name="description"/>
 <link href="https://www.growthsourced.com/extensie.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="GrowthSourced" property="og:site_name"/>
@@ -85,6 +85,24 @@
 .fn-step-n{ width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:var(--mint); color:#fff; font-weight:800; font-size:1.05rem; margin-bottom:18px; }
 .fn-step h3{ font-size:1.14rem; margin:0 0 8px; line-height:1.3; }
 .fn-step p{ color:var(--ink-soft); font-size:.97rem; line-height:1.55; margin:0; }
+.fn-checks li.is-fast{ padding:4px 12px 4px 8px; border-radius:999px; background:var(--mint); color:#fff; }
+.fn-checks li.is-fast svg{ color:#fff; }
+.fn-clock{ list-style:none; margin:0 0 48px; padding:0; display:grid; gap:12px; position:relative; }
+.fn-clock li{ position:relative; display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:14px; row-gap:2px; align-items:baseline;
+  padding:18px 20px; border-radius:18px; background:var(--white); border:1px solid var(--line); }
+.fn-clock .fn-time{ grid-row:span 2; align-self:center; min-width:58px; padding:6px 10px; border-radius:10px; text-align:center;
+  background:var(--mint-light); color:var(--mint-dark); font-weight:800; font-size:.95rem; font-variant-numeric:tabular-nums; }
+.fn-clock strong{ font-size:1.02rem; color:var(--ink); line-height:1.3; }
+.fn-clock li > span:last-child{ font-size:.9rem; color:var(--ink-soft); line-height:1.45; }
+.fn-clock li.is-live{ background:var(--mint); border-color:var(--mint); }
+.fn-clock li.is-live .fn-time{ background:#fff; color:var(--mint-dark); }
+.fn-clock li.is-live strong, .fn-clock li.is-live > span:last-child{ color:#fff; }
+@media (min-width:900px){
+  .fn-clock{ grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px; }
+  .fn-clock li{ grid-template-columns:1fr; row-gap:6px; padding:22px 20px; align-items:start; align-content:start; }
+  .fn-clock .fn-time{ grid-row:auto; justify-self:start; margin-bottom:8px; }
+}
+.fn-subhead{ font-size:1.25rem; letter-spacing:-.01em; margin:0 0 18px; }
 .fn-note{ margin:24px 0 0; font-size:.95rem; color:var(--ink-soft); }
 .fn-note strong{ color:var(--ink); }
 
@@ -160,6 +178,7 @@
 <span class="fn-mail">of mail <a href="mailto:info@growthsourced.com?subject=Chrome-extensie">info@growthsourced.com</a></span>
 </div>
 <ul class="fn-checks">
+<li class="is-fast"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H12L11 22l8.5-11.5H12L13 2z"></path></svg>Binnen 1 minuut live</li>
 <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>7 dagen gratis</li>
 <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Geen betaalgegevens nodig</li>
 <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Daarna €24,99 p/m incl. btw</li>
@@ -216,11 +235,19 @@
 <div class="wrap">
 <div class="fn-head">
 <span class="fn-eyebrow">Zo werkt het</span>
-<h2>Drie stappen naar echte, relevante volgers</h2>
+<h2>Binnen 1 minuut live</h2>
+<p>Geen gesprekken, geen onboarding en geen wachttijd. Je zet het zelf op, sneller dan je een kop koffie zet.</p>
 </div>
+<ol class="fn-clock" aria-label="Van installeren tot live in 1 minuut">
+<li><span class="fn-time">0:00</span><strong>Voeg de extensie toe aan Chrome</strong><span>Eén klik in de Chrome Web Store.</span></li>
+<li><span class="fn-time">0:15</span><strong>Open je Instagram in Chrome</strong><span>Log in zoals je gewend bent.</span></li>
+<li><span class="fn-time">0:30</span><strong>Kies accounts die op jou lijken</strong><span>Een bekend merk, een concurrent of een creator in je branche.</span></li>
+<li class="is-live"><span class="fn-time">1:00</span><strong>Je bent live</strong><span>De extensie gaat voor je aan de slag.</span></li>
+</ol>
+<h3 class="fn-subhead">Daarna gaat het vanzelf</h3>
 <ol class="fn-steps">
-<li class="fn-step"><span aria-hidden="true" class="fn-step-n">1</span><h3>Kies accounts die op jou lijken</h3><p>Een bekend merk, een concurrent of een populaire creator in je branche. Hun volgers zijn jouw ideale klanten.</p></li>
-<li class="fn-step"><span aria-hidden="true" class="fn-step-n">2</span><h3>De extensie volgt en liket hun volgers</h3><p>Verspreid over de dag, vanuit je eigen Chrome. Wie na een paar dagen niet terugvolgt, ontvolgt de extensie weer.</p></li>
+<li class="fn-step"><span aria-hidden="true" class="fn-step-n">1</span><h3>De extensie volgt en liket hun volgers</h3><p>Verspreid over de dag, vanuit je eigen Chrome. Hun volgers zijn jouw ideale klanten.</p></li>
+<li class="fn-step"><span aria-hidden="true" class="fn-step-n">2</span><h3>Wie niet terugvolgt, wordt ontvolgd</h3><p>Na een paar dagen ontvolgt de extensie wie niet terugvolgt, zodat je account netjes blijft.</p></li>
 <li class="fn-step"><span aria-hidden="true" class="fn-step-n">3</span><h3>Wie bij je past, volgt terug</h3><p>Echte mensen ontdekken je profiel en volgen je, omdat ze al interesse hebben in wat jij doet.</p></li>
 </ol>
 <p class="fn-note"><strong>Je opent gewoon je Instagram in Google Chrome</strong> en de extensie doet zijn werk. Je wachtwoord deel je met niemand, ook niet met ons.</p>
@@ -338,6 +365,7 @@
 <h2>Wees er als eerste bij</h2>
 <p class="lede center">Zet je op de lijst. Zodra de extensie in de Chrome Web Store staat, sturen we je de link en start je meteen je gratis week.</p>
 <ul class="fb-perks">
+<li>Binnen 1 minuut live</li>
 <li>7 dagen gratis</li>
 <li>Geen betaalgegevens nodig</li>
 <li>Daarna €24,99 p/m incl. btw</li>

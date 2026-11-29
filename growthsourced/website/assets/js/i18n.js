@@ -40,7 +40,7 @@ window.SL = (function(){
     t13: ["Houd me op de hoogte", "Keep me posted"],
     t14: ["Liever appen? Kan ook", "Prefer to message? Sure"],
     t15: ["Daarna kies je zelf of je overstapt op Pro voor €24,99 per maand incl. btw. Uitsluitend echte profielen, geen nepvolgers en geen advertenties.", "Afterwards you decide whether to upgrade to Pro for €24.99 a month incl. VAT. Only real profiles, no fake followers and no ads."],
-    t15g: ["7 dagen gratis, zonder betaalgegevens.", "7 days free, no payment details."],
+    t15g: ["Binnen 1 minuut live. 7 dagen gratis, zonder betaalgegevens.", "Live within 1 minute. 7 days free, no payment details."],
     t16: ["Jouw profiel", "Your profile"],
     t17: ["Zakelijk account · Nederland", "Business account · Netherlands"],
     t18: ["volgers", "followers"],
@@ -115,8 +115,8 @@ window.SL = (function(){
     t50: ["€ 18.900,12", "€ 18,900.12"],
 
     // ── #werkwijze — Zo pakken we het aan ──
-    t51: ["Zo werkt het", "How it works"],
-    t52: ["Je installeert de extensie, opent je Instagram in Google Chrome en kiest vergelijkbare accounts. De groei loopt via je eigen browser; jij richt je op je content en op het contact met je nieuwe volgers.", "You install the extension, open your Instagram in Google Chrome and choose similar accounts. The growth runs through your own browser; you focus on your content and on connecting with your new followers."],
+    t51: ["Binnen 1 minuut live", "Live within 1 minute"],
+    t52: ["Je installeert de extensie, opent je Instagram in Google Chrome en kiest vergelijkbare accounts. Dat is alles: binnen 1 minuut ben je live. Daarna loopt de groei via je eigen browser en richt jij je op je content en op het contact met je nieuwe volgers.", "You install the extension, open your Instagram in Google Chrome and choose similar accounts. That's it: you're live within 1 minute. After that the growth runs through your own browser while you focus on your content and on connecting with your new followers."],
     t53: ["Installeer de extensie", "Install the extension"],
     t54: ["Voeg GrowthSourced toe aan Google Chrome en start je gratis proefweek. Je hoeft geen betaalgegevens in te vullen.", "Add GrowthSourced to Google Chrome and start your free trial week. No payment details needed."],
     ig_h: ["Open je Instagram in Google Chrome", "Open your Instagram in Google Chrome"],
