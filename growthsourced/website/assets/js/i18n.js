@@ -146,7 +146,7 @@ window.SL = (function(){
     // ── #resultaten — Zo ziet een maand groei eruit ──
     t72: ["Zo kan je groei eruitzien", "What your growth can look like"],
     t73: ["Een voorbeeld van een zakelijk account over vier weken, met concrete cijfers in plaats van vage inschattingen.", "An example of a business account over four weeks, with concrete figures instead of vague estimates."],
-    rp_title: ["Maandrapport", "Monthly report"],
+    rp_title: ["Jouw groei", "Your growth"],
     rp_sub: ["Voorbeeld · zakelijk account", "Example · business account"],
     rp_period: ["Afgelopen 4 weken", "Last 4 weeks"],
     t74: ["Nieuwe volgers", "New followers"],
