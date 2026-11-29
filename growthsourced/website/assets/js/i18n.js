@@ -272,8 +272,8 @@ window.SL = (function(){
     rf_eyebrow: ["Doorverwijzen", "Referrals"],
     rf_h: ["Verwijs door en krijg een maand gratis", "Refer someone and get a month free"],
     rf_p: ["Ben je tevreden over je groei en ken je een ondernemer, merk of creator die ook wil groeien? Stuur ze naar GrowthSourced. Stappen ze over op Pro, dan krijg jij een maand gratis.", "Happy with your growth and know a business, brand or creator who wants to grow too? Send them to GrowthSourced. If they upgrade to Pro, you get a month free."],
-    rf_s1h: ["Tip ons een bedrijf", "Recommend a business"],
-    rf_s1p: ["Stuur ons via WhatsApp de naam en het Instagram-account van het bedrijf dat je aanraadt, en het e-mailadres van je eigen abonnement.", "Send us the name and Instagram account of the business you recommend on WhatsApp, along with the email address of your own subscription."],
+    rf_s1h: ["Geef een Instagram-account door", "Pass on an Instagram account"],
+    rf_s1p: ["Stuur ons via WhatsApp het Instagram-account dat je aanraadt, en je eigen Instagram-account. Geeft de nieuwe klant zelf door via wie die bij ons kwam, dan telt dat ook.", "Send us the Instagram account you recommend on WhatsApp, along with your own Instagram account. If the new customer tells us themselves who referred them, that counts too."],
     rf_s2h: ["Zij stappen over op Pro", "They upgrade to Pro"],
     rf_s2p: ["Ze starten hun gratis proefweek. Stappen ze daarna over op Pro, dan telt de doorverwijzing.", "They start their free trial week. If they upgrade to Pro afterwards, the referral counts."],
     rf_s3h: ["Jij krijgt een maand gratis", "You get a month free"],
@@ -292,7 +292,7 @@ window.SL = (function(){
     a2: ["href", "https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie.", "https://wa.me/31615259985?text=Hello!%20I%20have%20a%20question%20about%20the%20GrowthSourced%20Chrome%20extension."],  // WhatsApp-knop in de hero
     a3: ["href", "https://wa.me/31615259985?text=Hallo!%20Ik%20heb%20een%20vraag%20over%20de%20GrowthSourced%20Chrome-extensie.", "https://wa.me/31615259985?text=Hello!%20I%20have%20a%20question%20about%20the%20GrowthSourced%20Chrome%20extension."],  // WhatsApp-knop in de afsluitende CTA
     a7: ["aria-label", "Chat via WhatsApp", "Chat on WhatsApp"],  // zwevende WhatsApp-knop rechtsonder
-    a10: ["href", "https://wa.me/31615259985?text=Hoi%20GrowthSourced%21%20Ik%20wil%20iemand%20doorverwijzen.%20Naam%20en%20Instagram-account%3A%20", "https://wa.me/31615259985?text=Hi%20GrowthSourced%21%20I%27d%20like%20to%20refer%20someone.%20Name%20and%20Instagram%20account%3A%20"],  // WhatsApp-knop bij doorverwijzen
+    a10: ["href", "https://wa.me/31615259985?text=Hoi%20GrowthSourced!%20Ik%20wil%20iemand%20doorverwijzen.%0AInstagram-account%3A%20%40%0AMijn%20eigen%20Instagram-account%3A%20%40", "https://wa.me/31615259985?text=Hi%20GrowthSourced!%20I%27d%20like%20to%20refer%20someone.%0AInstagram%20account%3A%20%40%0AMy%20own%20Instagram%20account%3A%20%40"],  // WhatsApp-knop bij doorverwijzen
     a11: ["aria-label", "GrowthSourced op Instagram", "GrowthSourced on Instagram"],  // Instagram-icoon in de footer
   };
   var UI = {
