@@ -48,7 +48,7 @@
 
 (function(){
   // calculator: pure cost comparison for the same number of followers per month
-  //   Instagram ads = followers x ad cost per follower (slider €0,50–€20 in steps of €0,50, default €8)
+  //   Instagram ads = followers x ad cost per follower (slider €0,50–€20 in steps of €0,50, default €4)
   //   GrowthSourced = the subscription to the Chrome extension: €24,99 per month incl. VAT, no setup fee
   //   savings       = difference per month; per year = 12 x that (both bold)
   // Everything is calculated in whole cents (ad costs rounded to whole euros first), so the figures on screen always add up.
