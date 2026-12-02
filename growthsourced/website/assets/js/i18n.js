@@ -103,7 +103,7 @@ window.SL = (function(){
     t40: ["Resultaat: wie bij je past, volgt terug", "Result: the ones who fit you follow back"],
     t41: ["Gewenste nieuwe volgers per maand", "Desired new followers per month"],
     t42: ["Geschatte advertentiekosten per volger", "Estimated ad cost per follower"],
-    t43: ["Voor een echt geïnteresseerde volger ben je via betaalde Instagram-advertenties al snel €8–€10 kwijt. GrowthSourced Pro kost €24,99 per maand inclusief btw, zonder opstartkosten. De eerste 7 dagen probeer je gratis, zonder betaalgegevens.", "With paid Instagram ads, a genuinely interested follower easily costs €8–€10. GrowthSourced Pro costs €24.99 per month including VAT, with no setup fee. You try the first 7 days for free, without payment details."],
+    t43: ["Voor een echt geïnteresseerde volger ben je via betaalde Instagram-advertenties al snel €4–€8+ kwijt. GrowthSourced Pro kost €24,99 per maand inclusief btw, zonder opstartkosten. De eerste 7 dagen probeer je gratis, zonder betaalgegevens.", "With paid Instagram ads, a genuinely interested follower easily costs €4–€8+. GrowthSourced Pro costs €24.99 per month including VAT, with no setup fee. You try the first 7 days for free, without payment details."],
     t44: ["Kosten om dit aantal volgers te krijgen", "Cost to get this many followers"],
     t44a: ["Via Instagram-advertenties", "Via Instagram ads"],
     t45: ["€ 1.600 / maand", "€ 1,600 / month"],
